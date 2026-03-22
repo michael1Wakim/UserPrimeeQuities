@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.3.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 800 2322" style="enable-background:new 0 0 800 2322;" xml:space="preserve">
+<style type="text/css">
+	.st0{filter:url(#Adobe_OpacityMaskFilter);}
+	.st1{filter:url(#Adobe_OpacityMaskFilter_00000097470766907297075410000014730077261475325320_);}
+	
+		.st2{clip-path:url(#SVGID_00000044156669710026294910000001853598054463943865_);mask:url(#SVGID_00000093879841344246279460000005764528321204924078_);fill:url(#SVGID_00000182497076077462647640000006043506118361667466_);}
+	
+		.st3{clip-path:url(#SVGID_00000044156669710026294910000001853598054463943865_);fill:url(#SVGID_00000059292995215707119900000000774370293129596602_);enable-background:new    ;}
+	.st4{fill:#FFFFFF;}
+</style>
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="189.25" y="150.92" width="350.75" height="1931.83"/>
+	</defs>
+	<clipPath id="SVGID_00000165929850487220348790000017774037395197377429_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<defs>
+		<filter id="Adobe_OpacityMaskFilter" filterUnits="userSpaceOnUse" x="370.44" y="187.95" width="361.54" height="1740.5">
+			<feFlood  style="flood-color:white;flood-opacity:1" result="back"/>
+			<feBlend  in="SourceGraphic" in2="back" mode="normal"/>
+		</filter>
+	</defs>
+	
+		<mask maskUnits="userSpaceOnUse" x="370.44" y="187.95" width="361.54" height="1740.5" id="SVGID_00000132078427394046310700000000082864647766160518_">
+		<g class="st0">
+			<defs>
+				
+					<filter id="Adobe_OpacityMaskFilter_00000103965928600314224850000012915551828818867627_" filterUnits="userSpaceOnUse" x="370.44" y="187.95" width="361.54" height="1740.5">
+					<feFlood  style="flood-color:white;flood-opacity:1" result="back"/>
+					<feBlend  in="SourceGraphic" in2="back" mode="normal"/>
+				</filter>
+			</defs>
+			
+				<mask maskUnits="userSpaceOnUse" x="370.44" y="187.95" width="361.54" height="1740.5" id="SVGID_00000132078427394046310700000000082864647766160518_">
+				<g style="filter:url(#Adobe_OpacityMaskFilter_00000103965928600314224850000012915551828818867627_);">
+				</g>
+			</mask>
+			
+				<linearGradient id="SVGID_00000157987825519980552510000008026718851895092872_" gradientUnits="userSpaceOnUse" x1="370.4431" y1="1058.1962" x2="731.9861" y2="1058.1962">
+				<stop  offset="0.1141" style="stop-color:#000000"/>
+				<stop  offset="0.1897" style="stop-color:#0F0F0F"/>
+				<stop  offset="0.3354" style="stop-color:#373737"/>
+				<stop  offset="0.5347" style="stop-color:#767676"/>
+				<stop  offset="0.6726" style="stop-color:#A6A6A6"/>
+				<stop  offset="0.6815" style="stop-color:#AAAAAA"/>
+				<stop  offset="0.7676" style="stop-color:#C9C9C9"/>
+				<stop  offset="0.8512" style="stop-color:#E0E0E0"/>
+				<stop  offset="0.9302" style="stop-color:#EEEEEE"/>
+				<stop  offset="1" style="stop-color:#F2F2F2"/>
+			</linearGradient>
+			
+				<ellipse style="clip-path:url(#SVGID_00000165929850487220348790000017774037395197377429_);mask:url(#SVGID_00000132078427394046310700000000082864647766160518_);fill:url(#SVGID_00000157987825519980552510000008026718851895092872_);" cx="551.21" cy="1058.2" rx="180.77" ry="870.25"/>
+		</g>
+	</mask>
+	
+		<linearGradient id="SVGID_00000179605853078579227850000010052522449699244460_" gradientUnits="userSpaceOnUse" x1="382.787" y1="1058.1962" x2="1261.7971" y2="1058.1962">
+		<stop  offset="0.4657" style="stop-color:#130C0E"/>
+		<stop  offset="0.8868" style="stop-color:#130C0E"/>
+		<stop  offset="1" style="stop-color:#130C0E"/>
+	</linearGradient>
+	
+		<ellipse style="clip-path:url(#SVGID_00000165929850487220348790000017774037395197377429_);fill:url(#SVGID_00000179605853078579227850000010052522449699244460_);enable-background:new    ;" cx="551.21" cy="1058.2" rx="180.77" ry="870.25"/>
+</g>
+<path class="st4" d="M535.74,1924.64L535.74,1924.64c-2.11,0-3.81-1.71-3.81-3.81V194c0-2.11,1.71-3.81,3.81-3.81l0,0
+	c2.11,0,3.81,1.71,3.81,3.81v1726.83C539.55,1922.94,537.84,1924.64,535.74,1924.64z"/>
+</svg>
